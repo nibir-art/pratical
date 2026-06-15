@@ -3,8 +3,11 @@ def is_prime(n):
         return "not a prime"
     else:
         if (n%2==0):
-            print("not a prime")
-        else:
-            
-        
-            
+            return "not a prime"
+        i = 3
+        while i * i <= n:
+            if n % i == 0:
+                return "not a prime"
+            i += 2
+    return "prime"
+print(is_prime(7))
